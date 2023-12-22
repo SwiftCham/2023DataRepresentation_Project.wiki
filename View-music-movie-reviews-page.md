@@ -74,3 +74,4 @@ app.get('/api/getMovieReviews', async (req, res) => {
 ```
 
 as you can see the file also has two buttons which use the ```useNavigate``` functionality these buttons are for the deletion and editing of individuel reviews, and route to deletion and editing component pages which will be covered in a seperate wiki page
+[delete and edit review documentation](https://github.com/SwiftCham/2023DataRepresentation_Project/wiki/Delete-and-edit-reviews)
