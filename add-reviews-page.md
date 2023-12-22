@@ -51,4 +51,4 @@ const musicReviewSchema = new mongoose.Schema({
 
 ```
 
-this is then sent up to one of two collections in a mongodb database to be stored and pulled from for viewing reviews.
+this is then sent up to one of two collections in a mongodb database to be stored and pulled from for [viewing reviews](https://github.com/SwiftCham/2023DataRepresentation_Project/wiki/View-music-movie-reviews-page).
