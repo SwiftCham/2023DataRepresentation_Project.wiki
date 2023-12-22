@@ -1,4 +1,4 @@
-this page allows a user to add a muic review or movie review as shown below:
+this page allows a user to add a music review or movie review as shown below:
 
 <img width="937" alt="Screenshot 2023-12-21 at 21 08 05" src="https://github.com/SwiftCham/2023DataRepresentation_Project/assets/117607406/8b90233b-059e-46db-adb7-d32c85c094ba">
 <img width="936" alt="Screenshot 2023-12-21 at 21 07 48" src="https://github.com/SwiftCham/2023DataRepresentation_Project/assets/117607406/e94d9536-35fd-49f6-8b79-8230d5bd90d4">
